@@ -49,12 +49,16 @@ Oi! 👋 Eu sou o **Nicolas Wagner**, também conhecido como **Nergaw**.
 ## 📊 Estatísticas
 
 <div align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=NERGAW&show_icons=true&theme=tokyonight&hide_border=true&bg_color=120B24&title_color=A78BFA&icon_color=FDE68A&text_color=E9E4FF&locale=pt-br&include_all_commits=true" alt="Estatísticas do GitHub" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=NERGAW&layout=compact&theme=tokyonight&hide_border=true&bg_color=120B24&title_color=A78BFA&text_color=E9E4FF&locale=pt-br" alt="Linguagens mais usadas" />
+  <img src="https://streak-stats.demolab.com?user=NERGAW&theme=tokyonight&hide_border=true&background=120B24&ring=A78BFA&fire=FDE68A&currStreakLabel=A78BFA&locale=pt_br" alt="Sequência de contribuições" />
 </div>
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com?user=NERGAW&theme=tokyonight&hide_border=true&background=120B24&ring=A78BFA&fire=FDE68A&currStreakLabel=A78BFA&locale=pt_br" alt="Sequência de contribuições" />
+  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=NERGAW&theme=tokyonight" alt="Estatísticas do GitHub" />
+  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=NERGAW&theme=tokyonight" alt="Linguagens dos repositórios" />
+</div>
+
+<div align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=NERGAW&bg_color=120B24&color=E9E4FF&line=A78BFA&point=FDE68A&area=true&area_color=8B5CF6&hide_border=true&custom_title=Atividade%20no%20GitHub" alt="Gráfico de atividade" />
 </div>
 
 ## 🚀 Projetos em destaque
