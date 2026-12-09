@@ -21,11 +21,11 @@ Oi! 👋 Eu sou o **Nicolas Wagner**, também conhecido como **Nergaw**.
 <p>
   <a href="https://github.com/NERGAW"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
   <a href="https://discord.gg/ZW29vWGT4U"><img src="https://img.shields.io/badge/Discord_Wox_404-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord da Wox 404" /></a>
+  <a href="https://www.youtube.com/@Nergaw_xX"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" /></a>
+  <a href="https://www.instagram.com/_nergaw_/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
   <!-- Para adicionar mais redes, descomente e troque os links:
-  <a href="https://youtube.com/@SEU_CANAL"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" /></a>
   <a href="https://tiktok.com/@SEU_USUARIO"><img src="https://img.shields.io/badge/TikTok-000000?style=for-the-badge&logo=tiktok&logoColor=white" alt="TikTok" /></a>
   <a href="https://linkedin.com/in/SEU_USUARIO"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://instagram.com/SEU_USUARIO"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
   -->
 </p>
 
