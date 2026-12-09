@@ -57,10 +57,6 @@ Oi! 👋 Eu sou o **Nicolas Wagner**, também conhecido como **Nergaw**.
   <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=NERGAW&theme=tokyonight" alt="Linguagens dos repositórios" />
 </div>
 
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=NERGAW&bg_color=120B24&color=E9E4FF&line=A78BFA&point=FDE68A&area=true&area_color=8B5CF6&hide_border=true&custom_title=Atividade%20no%20GitHub" alt="Gráfico de atividade" />
-</div>
-
 ## 🚀 Projetos em destaque
 
 - 🤖 **[ISABELLA](https://github.com/NERGAW/ISABELLA)**: assistente virtual em Python
